@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bobby-g"
+version = "0.1.0"
+description = "Lightweight YouTube workflow CLI"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["yt-dlp>=2024.12.0"]
+
+[project.scripts]
+bobby-g = "bobby_g:main"
